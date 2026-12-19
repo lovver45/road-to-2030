@@ -1,147 +1,147 @@
 {
-  "checkedAt": "2026-12-18T21:24:42.160802+00:00",
+  "checkedAt": "2026-12-19T03:29:27.275735+00:00",
   "schools": {
     "홍익대": {
       "url": "https://www.hongik.ac.kr/kr/admission/recruitment-transfer.do?articleNo=160942&mode=view",
-      "hash": "22e5a86553dc25559365d44b8bfc2607e79b7c9e4eb4ea69083d31d9e34c54d2",
+      "hash": "bb839919d7c647091dbf651747a62a4f51691b63211ed27958058df3adc5dcbb",
       "status": "changed",
-      "lastSuccess": "2026-12-18T21:24:42.160802+00:00",
-      "changedAt": "2026-12-18T21:24:42.160802+00:00",
-      "lastAttempt": "2026-12-18T21:24:42.160802+00:00"
+      "lastSuccess": "2026-12-19T03:29:27.275735+00:00",
+      "changedAt": "2026-12-19T03:29:27.275735+00:00",
+      "lastAttempt": "2026-12-19T03:29:27.275735+00:00"
     },
     "한양대": {
       "url": "https://go.hanyang.ac.kr/web/mojib/mojib.do?m_type=PYEONIP",
       "hash": "e41e52fe9ad9d5843ebd3f3285185a21bca78695903b28533dc0915944d50d0c",
       "status": "same",
-      "lastSuccess": "2026-12-18T21:24:42.160802+00:00",
+      "lastSuccess": "2026-12-19T03:29:27.275735+00:00",
       "changedAt": null,
-      "lastAttempt": "2026-12-18T21:24:42.160802+00:00"
+      "lastAttempt": "2026-12-19T03:29:27.275735+00:00"
     },
     "중앙대": {
       "url": "https://admission.cau.ac.kr/detail.do?board_seq=3360&menuurl=%2BSEb%2B8ZxT2JhjxbjGeo8mw%3D%3D&pageNo=1",
-      "hash": "1cb8d5e6bf5fffcc80635440874b4d91ef81f6340ea166dcdad63ebdb3de0a1e",
+      "hash": "2ec16f75dacb81c4f2ed2074e719d52a5eafa21e18c5d9577805f634a2e69598",
       "status": "changed",
-      "lastSuccess": "2026-12-18T21:24:42.160802+00:00",
-      "changedAt": "2026-12-18T21:24:42.160802+00:00",
-      "lastAttempt": "2026-12-18T21:24:42.160802+00:00"
+      "lastSuccess": "2026-12-19T03:29:27.275735+00:00",
+      "changedAt": "2026-12-19T03:29:27.275735+00:00",
+      "lastAttempt": "2026-12-19T03:29:27.275735+00:00"
     },
     "경희대": {
       "url": "https://iphak.khu.ac.kr/submenu.do?menuurl=cRn%2FaEwx6apTQh9HEMyZTw%3D%3D",
-      "hash": "a151c45f232d83818644a1aed2efd568251fd0ed15685d9d0da078f1a829444d",
+      "hash": "7fc75935aea2a424ffe401647c18135e3dc03a422bf8906d2e91ca1f6e6ab963",
       "status": "changed",
-      "lastSuccess": "2026-12-18T21:24:42.160802+00:00",
-      "changedAt": "2026-12-18T21:24:42.160802+00:00",
-      "lastAttempt": "2026-12-18T21:24:42.160802+00:00"
+      "lastSuccess": "2026-12-19T03:29:27.275735+00:00",
+      "changedAt": "2026-12-19T03:29:27.275735+00:00",
+      "lastAttempt": "2026-12-19T03:29:27.275735+00:00"
     },
     "서울시립대": {
       "url": "https://admission.uos.ac.kr/admissionNew/html/pyunib/info.do?menuid=2002003001000000000",
       "hash": "22121f717bafec9df1a92144741dc7a589b718a231b60341bcb80fac640d11f3",
       "status": "same",
-      "lastSuccess": "2026-12-18T21:24:42.160802+00:00",
+      "lastSuccess": "2026-12-19T03:29:27.275735+00:00",
       "changedAt": "2026-12-07T10:05:27.109701+00:00",
-      "lastAttempt": "2026-12-18T21:24:42.160802+00:00"
+      "lastAttempt": "2026-12-19T03:29:27.275735+00:00"
     },
     "숭실대": {
       "url": "https://iphak.ssu.ac.kr/pdfjs-dist/web/viewer.html?file=%2Fupload%2FSSU%281%29_261201143032.pdf",
       "hash": "cd2a7268e4176cf4a1c50494e588aa936295effa6c24be414a096502bc42ed22",
       "status": "same",
-      "lastSuccess": "2026-12-18T21:24:42.160802+00:00",
+      "lastSuccess": "2026-12-19T03:29:27.275735+00:00",
       "changedAt": null,
-      "lastAttempt": "2026-12-18T21:24:42.160802+00:00"
+      "lastAttempt": "2026-12-19T03:29:27.275735+00:00"
     },
     "단국대 죽전": {
       "url": "https://ipsi.dankook.ac.kr/jukjeon/doumi/mojip.html?bbsid=juk_paper",
       "hash": "5a4ab1fa70b8c17a63ef09d93b197110ade9158077d04837d915838f809d29c6",
       "status": "same",
-      "lastSuccess": "2026-12-18T21:24:42.160802+00:00",
+      "lastSuccess": "2026-12-19T03:29:27.275735+00:00",
       "changedAt": null,
-      "lastAttempt": "2026-12-18T21:24:42.160802+00:00"
+      "lastAttempt": "2026-12-19T03:29:27.275735+00:00"
     },
     "인하대": {
       "url": "https://admission.inha.ac.kr/",
       "status": "error",
-      "lastAttempt": "2026-12-18T21:24:42.160802+00:00",
+      "lastAttempt": "2026-12-19T03:29:27.275735+00:00",
       "error": "insufficient visible text"
     },
     "아주대": {
       "url": "https://www.iajou.ac.kr/notice/view.php?bn=79047&f=&m_type=&nPage=-64&s=",
-      "hash": "533f5affd9d42dc847b1086daa9e74a452d7533effdd642d29a9a3647fbfa899",
+      "hash": "84c07d4688dd69f54ede0f73236e78aa804160e536893c93bb4411915f090115",
       "status": "changed",
-      "lastSuccess": "2026-12-18T21:24:42.160802+00:00",
-      "changedAt": "2026-12-18T21:24:42.160802+00:00",
-      "lastAttempt": "2026-12-18T21:24:42.160802+00:00"
+      "lastSuccess": "2026-12-19T03:29:27.275735+00:00",
+      "changedAt": "2026-12-19T03:29:27.275735+00:00",
+      "lastAttempt": "2026-12-19T03:29:27.275735+00:00"
     },
     "서강대": {
       "url": "https://admission.sogang.ac.kr/",
       "status": "error",
-      "lastAttempt": "2026-12-18T21:24:42.160802+00:00",
+      "lastAttempt": "2026-12-19T03:29:27.275735+00:00",
       "error": "HTTPSConnectionPool(host='admission.sogang.ac.kr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     },
     "세종대": {
       "url": "https://ipsi.sejong.ac.kr/ipsi/transfer/notice.do?articleNo=2801&mode=view",
-      "hash": "4885788c877309ac99e2f8a7500f7c9ebe4e0f3ba603ce9700e98e27bc684b02",
+      "hash": "b8c219650be989654d7cbec209995f36bea537e71022c85464b7bdc26823f4fd",
       "status": "changed",
-      "lastSuccess": "2026-12-18T21:24:42.160802+00:00",
-      "changedAt": "2026-12-18T21:24:42.160802+00:00",
-      "lastAttempt": "2026-12-18T21:24:42.160802+00:00"
+      "lastSuccess": "2026-12-19T03:29:27.275735+00:00",
+      "changedAt": "2026-12-19T03:29:27.275735+00:00",
+      "lastAttempt": "2026-12-19T03:29:27.275735+00:00"
     },
     "광운대": {
       "url": "https://iphak.kw.ac.kr/",
       "status": "error",
-      "lastAttempt": "2026-12-18T21:24:42.160802+00:00",
+      "lastAttempt": "2026-12-19T03:29:27.275735+00:00",
       "error": "insufficient visible text"
     },
     "한국외대": {
       "url": "https://adms.hufs.ac.kr/",
       "status": "error",
-      "lastAttempt": "2026-12-18T21:24:42.160802+00:00",
+      "lastAttempt": "2026-12-19T03:29:27.275735+00:00",
       "error": "insufficient visible text"
     },
     "성균관대": {
       "url": "https://admission2.skku.edu/admission/html/transfer/guide.html",
       "status": "error",
-      "lastAttempt": "2026-12-18T21:24:42.160802+00:00",
+      "lastAttempt": "2026-12-19T03:29:27.275735+00:00",
       "error": "HTTPSConnectionPool(host='admission2.skku.edu', port=443): Max retries exceeded with url: /admission/html/transfer/guide.html (Caused by NameResolutionError(\"HTTPSConnection(host='admission2.skku.edu', port=443): Failed to resolve 'admission2.skku.edu' ([Errno -2] Name or service not known)\"))"
     },
     "동국대": {
       "url": "https://ipsi.dongguk.edu/admission/html/transfer/guide.asp",
       "hash": "4d15b650fd44c83dfb488dac2633548e0406c9d17acf3053ea598b9c54974d19",
       "status": "same",
-      "lastSuccess": "2026-12-18T21:24:42.160802+00:00",
+      "lastSuccess": "2026-12-19T03:29:27.275735+00:00",
       "changedAt": "2026-12-18T09:37:19.771781+00:00",
-      "lastAttempt": "2026-12-18T21:24:42.160802+00:00"
+      "lastAttempt": "2026-12-19T03:29:27.275735+00:00"
     },
     "상명대": {
       "url": "https://admission.smu.ac.kr/_seoul/iphak/mojip.html?bbsid=seoul_mojib&ctg_cd=pyunip",
       "hash": "616e3542c01c843092db7ed58c0f84d8aab1b9622412e33768d952a12e51379c",
       "status": "same",
-      "lastSuccess": "2026-12-18T21:24:42.160802+00:00",
+      "lastSuccess": "2026-12-19T03:29:27.275735+00:00",
       "changedAt": "2026-12-09T10:36:43.609132+00:00",
-      "lastAttempt": "2026-12-18T21:24:42.160802+00:00"
+      "lastAttempt": "2026-12-19T03:29:27.275735+00:00"
     },
     "명지대": {
       "url": "https://iphak.mju.ac.kr/pages/?b=B_1_1&cate=%ED%8E%B8%EC%9E%85%ED%95%99&p=25",
-      "hash": "5f7b73447490301dec59c2c531c0f972104a22d137545fbcd122722c896a5aa8",
+      "hash": "f9f47774722effcb092987ba8605ca4a6d8a606d6bda41e1707019ea1f2db4de",
       "status": "changed",
-      "lastSuccess": "2026-12-18T21:24:42.160802+00:00",
-      "changedAt": "2026-12-18T21:24:42.160802+00:00",
-      "lastAttempt": "2026-12-18T21:24:42.160802+00:00"
+      "lastSuccess": "2026-12-19T03:29:27.275735+00:00",
+      "changedAt": "2026-12-19T03:29:27.275735+00:00",
+      "lastAttempt": "2026-12-19T03:29:27.275735+00:00"
     },
     "한양대 ERICA": {
       "url": "https://goerica.hanyang.ac.kr/admission/html/transfer/guide.asp",
       "hash": "b63d3a8ad45a67e17a538e00f0d45df39af35870cb23408a2b158997ed4f007a",
       "status": "same",
-      "lastSuccess": "2026-12-18T21:24:42.160802+00:00",
+      "lastSuccess": "2026-12-19T03:29:27.275735+00:00",
       "changedAt": "2026-12-08T03:53:17.449732+00:00",
-      "lastAttempt": "2026-12-18T21:24:42.160802+00:00"
+      "lastAttempt": "2026-12-19T03:29:27.275735+00:00"
     },
     "인천대": {
       "url": "https://admission.inu.ac.kr/submenu.do?menuurl=hB8GYKGYSI7BBlNJFDXa%2BQ%3D%3D",
       "hash": "7f412e8bd6ceacd52ebb29828206aef903b7e051ee591a3a1cd1dd0ed1de5b77",
       "status": "same",
-      "lastSuccess": "2026-12-18T21:24:42.160802+00:00",
+      "lastSuccess": "2026-12-19T03:29:27.275735+00:00",
       "changedAt": null,
-      "lastAttempt": "2026-12-18T21:24:42.160802+00:00"
+      "lastAttempt": "2026-12-19T03:29:27.275735+00:00"
     }
   }
 }
